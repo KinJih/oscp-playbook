@@ -1,0 +1,11 @@
+# Local agent and editor state
+.agents/
+.codex/
+.obsidian/
+
+# Sensitive local files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
